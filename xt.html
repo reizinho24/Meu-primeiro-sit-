@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel Xit - Free Fire (Demo)</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .panel {
+      width: 360px;
+      background: #111;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 25px rgba(0, 255, 150, 0.2);
+    }
+
+    .panel h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00ff9d;
+      font-size: 22px;
+    }
+
+    .option {
+      background: #1c1c1c;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .option span {
+      font-size: 14px;
+    }
+
+    .option input {
+      transform: scale(1.3);
+      accent-color: #00ff9d;
+    }
+
+    .btn {
+      width: 100%;
+      margin-top: 15px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #00ff9d;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #00cc7a;
+    }
+
+    .extra-xits {
+      margin-top: 15px;
+    }
+
+    .extra-xits div {
+      background: #1c1c1c;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 6px;
+      font-size: 13px;
+    }
+
+    .footer {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 11px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="panel">
+    <h1>Painel Xit FF</h1>
+
+    <div class="option">
+      <span>HS Cabeça</span>
+      <input type="checkbox">
+    </div>
+
+    <div class="option">
+      <span>HS Pescoço</span>
+      <input type="checkbox">
+    </div>
+
+    <div class="option">
+      <span>HS Peito</span>
+      <input type="checkbox">
+    </div>
+
+    <button class="btn" onclick="adicionarXit()">Adicionar Xit</button>
+
+    <div class="extra-xits" id="listaXits"></div>
+
+    <div class="footer">
+      Interface demo • HTML/CSS/JS
+    </div>
+  </div>
+
+  <script>
+    let contador = 1;
+
+    function adicionarXit() {
+      const lista = document.getElementById("listaXits");
+      const novo = document.createElement("div");
+      novo.innerText = "Xit extra #" + contador;
+      lista.appendChild(novo);
+      contador++;
+    }
+  </script>
+
+</body>
+</html>
